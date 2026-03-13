@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Mirella Maioli 👋
 
-<!--
-**Mirella-Maioli/Mirella-Maioli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Development student at PUCPR  
+🛠 Junior IT Technician  
+📊 Interested in Backend Development, Data and Cloud Technologies
 
-Here are some ideas to get you started:
+## Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- SQL
+- JavaScript
+- C
+- Power BI
+- Active Directory
+- Linux
+
+## Current Focus
+
+- Backend development
+- APIs
+- Data analysis
+- Cloud technologies
+
+## Projects
+
+🔐 Electronic Lock System – IoT project developed at SENAI  
+📊 Power BI Monitoring Dashboard  
+🧠 Task Manager API (in development)
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/mirella-maioli-154a72265/
